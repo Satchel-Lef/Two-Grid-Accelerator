@@ -126,4 +126,4 @@ R2025b. Other versions and experiment scripts have not been verified.
 
 ## License
 
-A project-wide license has not yet been specified.
+This project is licensed under the [MIT License](../LICENSE).
