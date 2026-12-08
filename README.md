@@ -4,6 +4,9 @@ Copyright Satchel Lefebvre, Tufts University.
 
 MATLAB implementations and experiments for two-grid acceleration (TGA),
 Anderson acceleration, and nonlinear GMRES methods applied to linear systems.
+The code accompanies the paper
+[A Unified Two-Grid Framework for Anderson Acceleration and Nonlinear GMRES](https://arxiv.org/abs/2609.13091)
+by J. Adler, Y. He, X. Hu, and S. Lefebvre.
 A Python version is in development.
 
 ## Contents
